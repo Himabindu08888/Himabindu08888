@@ -1,6 +1,6 @@
 # Hi, I'm Himabindu Garinti 👋
 
-B.Tech Artificial Intelligence graduate (2026) and Java Full-Stack developer based in Bangalore, India.
+B.Tech Artificial Intelligence graduate (2026) and Java Full-Stack(Fresher) based in Bangalore, India.
 I build backend-focused applications using Java, Spring Boot, and PostgreSQL, and I'm looking for an entry-level software engineer role.
 
 ## 🛠 Tech Stack
